@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MainFlow - Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="main">Main</span><span class="flow">Flow</span>
+      </div>
+      <ul class="menu">
+        <li><a href="#hero">Home</a></li>
+        <li>
+          <a href="#features">Features ▾</a>
+          <ul class="dropdown">
+            <li><a href="#">Feature 1</a></li>
+            <li><a href="#">Feature 2</a></li>
+            <li><a href="#">Feature 3</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#services">Services ▾</a>
+          <ul class="dropdown">
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Development</a></li>
+            <li><a href="#">SEO</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <!-- Mobile Menu Button -->
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Welcome to <span class="highlight">MainFlow</span></h1>
+      <p>We create fast, modern, and interactive web experiences.</p>
+      <a href="#features" class="cta">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <h2>Our Key Features</h2>
+    <div class="feature-container">
+      <div class="feature-box">
+        <h3>🚀 Fast Performance</h3>
+        <p>Optimized for speed and scalability.</p>
+      </div>
+      <div class="feature-box">
+        <h3>📱 Mobile Friendly</h3>
+        <p>Responsive design for all devices.</p>
+      </div>
+      <div class="feature-box">
+        <h3>🔒 Secure</h3>
+        <p>Top-notch security features to protect your data.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="features" id="services">
+    <h2>Our Services</h2>
+    <div class="feature-container">
+      <div class="feature-box">
+        <h3>🎨 Web Design</h3>
+        <p>Creative and user-friendly designs.</p>
+      </div>
+      <div class="feature-box">
+        <h3>💻 Development</h3>
+        <p>Full-stack development solutions.</p>
+      </div>
+      <div class="feature-box">
+        <h3>📈 SEO</h3>
+        <p>Boost your visibility with SEO strategies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MainFlow | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
